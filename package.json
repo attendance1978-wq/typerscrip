@@ -1,0 +1,16 @@
+{
+  "name": "typerscript",
+  "version": "1.0.0",
+  "description": "A typed scripting language (.tps) for the browser",
+  "main": "dist/typerscript.umd.js",
+  "module": "dist/typerscript.esm.js",
+  "browser": "dist/typerscript.umd.js",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node test/index.test.js"
+  },
+  "keywords": ["typerscript", "tps", "browser", "scripting", "typed", "language"],
+  "license": "MIT",
+  "files": ["dist/", "README.md"],
+  "devDependencies": {}
+}
